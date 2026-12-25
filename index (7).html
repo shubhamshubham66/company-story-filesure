@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tarangini Packaging: the company story</title>
+<meta name="claude:search" content="A one-minute story of a made-up Indian company, Tarangini Packaging Private Limited, built from its MCA-style filings. Shows year-by-year events, a revenue and profit chart, and the data problems found and fixed. Looks like a company-profile page on Screener or Tofler. Works on phone and laptop.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F8FA;--card:#fff;--ink:#111A2E;--mute:#586174;--line:#E3E7EE;--rev:#1F3A5F;--gain:#12A073;--loss:#C1273D;--warn:#9A6200;--warnbg:#FFF4DC;--kraft:#C1273D;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E141B;--card:#17202B;--ink:#EDF1F6;--mute:#9BA7B6;--line:#2A3645;--rev:#7FA8D6;--gain:#58BFA3;--loss:#EE7C68;--warn:#F0BE62;--warnbg:#2E2514;--kraft:#D2A569;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E141B;--card:#17202B;--ink:#EDF1F6;--mute:#9BA7B6;--line:#2A3645;--rev:#7FA8D6;--gain:#58BFA3;--loss:#EE7C68;--warn:#F0BE62;--warnbg:#2E2514;--kraft:#D2A569;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:20px 16px 56px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+h1{font-size:clamp(1.6rem,5.5vw,2.3rem)}
+h2{font-size:1.3rem;margin-bottom:4px}
+.sub{color:var(--mute);margin:6px 0 0;font-size:.95rem}
+.story{border-left:4px solid var(--kraft);padding:2px 0 2px 14px;margin:20px 0;font-size:1.05rem;max-width:66ch}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 16px;margin-top:16px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:1.45rem;font-family:Georgia,serif}.stat span{color:var(--mute);font-size:.85rem}
+.pos{color:var(--gain)}.neg{color:var(--loss)}
+.chart{width:100%;height:auto;display:block;margin-top:10px}
+.chart text{fill:var(--mute);font:18px system-ui,sans-serif}.chart .v{fill:var(--ink);font-weight:600}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.tl{list-style:none;margin:12px 0 0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 14px}
+.tl li::before{content:"";position:absolute;left:-25px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--rev);border:2px solid var(--card)}
+.tl li.ev::before{background:var(--kraft)}.tl li.bad::before{background:var(--loss)}
+.tl time{font-size:.82rem;color:var(--mute);display:block}
+.tl strong{display:block}
+.tag{display:inline-block;font-size:.75rem;border-radius:99px;padding:1px 8px;margin-left:6px;background:var(--warnbg);color:var(--warn);font-weight:600;vertical-align:middle}
+.issue{border-top:1px solid var(--line);padding:12px 0}.issue:first-of-type{border-top:0}
+.issue summary{cursor:pointer;font-weight:600;list-style:none}
+.issue summary::-webkit-details-marker{display:none}
+.issue summary::before{content:"+";display:inline-block;width:1.2em;color:var(--kraft)}
+.issue[open] summary::before{content:"–"}
+.issue p{margin:8px 0 0 1.2em;color:var(--mute);font-size:.95rem}
+.issue p b{color:var(--ink)}
+.msg{padding:28px 16px;text-align:center;color:var(--mute)}
+.msg strong{display:block;color:var(--ink);margin-bottom:4px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:420px;font-size:.92rem}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:600}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:20}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:21;background:var(--card);border-bottom:1px solid var(--line)}
+nav.top .in{max-width:880px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:0 12px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav.top a{color:var(--mute);text-decoration:none;font-size:.92rem;padding:14px 10px}
+nav.top a:hover{color:var(--ink)}nav.top a.brand{color:var(--ink);font-family:Georgia,serif;font-weight:700;margin-right:auto;padding-left:4px}
+nav.top a.brand i{font-style:normal;color:var(--kraft)}
+.hero{background:#14202E;color:#fff;border-radius:14px;padding:26px 18px;margin-top:4px}
+.hero .badge{display:inline-block;font-size:.8rem;background:#B98A4B;color:#14202E;font-weight:700;border-radius:99px;padding:2px 10px;margin-bottom:12px}
+.hero .sub{color:#C5CEDA;max-width:56ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero .cta a{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.hero .cta a:first-child{background:#fff;color:#14202E}.hero .cta a+a{border:1px solid #5B6B7F;color:#fff}
+.up,.rs{padding:10px 16px;border-radius:8px;border:1px dashed #B98A4B;color:#fff;font:600 .95rem system-ui,sans-serif;background:transparent;cursor:pointer}
+.up:focus-within,.rs:focus-visible{outline:3px solid #fff;outline-offset:2px}
+footer{background:#14202E;color:#C5CEDA;margin-top:40px;padding:28px 16px calc(28px + env(safe-area-inset-bottom,0px))}
+footer .in{max-width:880px;margin:0 auto;display:grid;gap:20px;grid-template-columns:1fr}
+footer h3{margin:0 0 6px;color:#fff;font-family:Georgia,serif;font-size:1.05rem}
+footer p{margin:0;font-size:.9rem}footer a{color:#fff}
+footer .end{max-width:880px;margin:20px auto 0;border-top:1px solid #2F3D4E;padding-top:14px;font-size:.82rem}
+@media(min-width:720px){.hero{padding:40px 36px}footer .in{grid-template-columns:2fr 1fr 1fr}}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.stat b,nav.top a.brand,footer h3{font-family:Lora,Georgia,serif;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--kraft:#E5566B}}
+:root[data-theme="dark"]{--kraft:#E5566B}
+body::before{background:#111A2E}
+nav.top{background:#111A2E;border-bottom:0}nav.top a{color:#B6C0D0}nav.top a.brand,nav.top a:hover{color:#fff}
+nav.top a.btn{background:#C1273D;color:#fff;border-radius:8px;padding:8px 14px;margin:8px 0 8px 8px;font-weight:600}
+.hero{background:#111A2E;border-radius:16px;padding:28px 18px;display:grid;gap:26px;margin-top:8px}
+.hero .badge{background:#C1273D;color:#fff}.hero h1{font-size:clamp(1.9rem,6vw,2.8rem);color:#fff}
+.hero .cta a:first-child{background:#C1273D;color:#fff}.up{border-color:#5B6B7F}
+.snap{background:var(--card);color:var(--ink);border-radius:12px;padding:16px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.snap .hd{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+.snap .hd b{font-family:Lora,Georgia,serif}.snap .hd span{font-size:.75rem;background:#E3F6EE;color:#0B7A57;border-radius:6px;padding:2px 8px;font-weight:600}
+.snap .top{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.ring{flex:none;width:64px;height:64px;border-radius:50%;border:3px solid #12A073;display:grid;place-items:center;font:600 1.5rem Lora,Georgia,serif;color:#12A073}
+.snap small{color:var(--mute);display:block}
+.br{display:grid;grid-template-columns:34px 1fr 74px;gap:8px;align-items:center;font-size:.85rem;margin:6px 0}
+.br i{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.br u{display:block;height:100%;background:var(--rev);border-radius:9px}.br b{text-align:right;font-weight:500}
+.flag{border-left:3px solid #C1273D;background:var(--bg);padding:8px 12px;margin-top:12px;border-radius:0 8px 8px 0;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:14px}
+.grid div{padding:16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
+.grid b{display:block;margin-bottom:4px}.grid p{margin:0;color:var(--mute);font-size:.9rem}
+.grid .go{background:#111A2E;color:#fff;border:0}.grid .go a{display:inline-block;margin-top:10px;background:#C1273D;color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-weight:600;font-size:.9rem}
+.band{background:#111A2E;color:#fff;margin-top:40px;padding:36px 16px}
+.band .in{max-width:880px;margin:0 auto;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.band h2{color:#fff;font-size:1.5rem}.band p{color:#B6C0D0;margin:6px 0 0}
+.band .cta{display:flex;gap:10px;flex-wrap:wrap}.band .cta a{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;color:#fff;border:1px solid #5B6B7F}.band .cta a:first-child{background:#C1273D;border-color:#C1273D}
+footer{background:var(--card);color:var(--mute);margin-top:0;border-top:1px solid var(--line)}footer h3{color:var(--ink)}footer a{color:var(--ink)}footer .end{border-color:var(--line)}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr 1fr;align-items:center;padding:48px 40px}.grid{grid-template-columns:repeat(4,1fr)}}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--rev);outline-offset:2px;border-radius:4px}
+@media(min-width:720px){main{padding:40px 24px 72px}.stats{grid-template-columns:repeat(4,1fr)}section{padding:24px}}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Sections"><div class="in"><a class="brand" href="#overview">Company<i>Story</i></a><a href="#overview">Overview</a><a href="#financials">Financials</a><a href="#timeline">Timeline</a><a href="#data">Data checks</a><a class="btn" href="#overview">Upload filings</a></div></nav>
+<main id="app" aria-live="polite"><div class="msg"><strong>Loading filings…</strong></div></main>
+<div class="band"><div class="in"><div><h2>Start with whichever is bothering you more.</h2><p>The numbers if you want the story. The problems if you want to trust it.</p></div><div class="cta"><a href="#financials">See revenue and profit</a><a href="#data">See the data problems</a></div></div></div>
+<footer><div class="in"><div><h3>About this page</h3><p>It turns a list of company filings into a story a business owner can read in a minute. The company and every figure are made up for this project.</p></div><div><h3>On this page</h3><p><a href="#overview">Overview</a><br><a href="#financials">Financials</a><br><a href="#timeline">Timeline</a><br><a href="#data">Data checks</a></p></div><div><h3>Units</h3><p>L = lakh (1,00,000)<br>Cr = crore (1,00,00,000)<br>FY = financial year, April to March</p></div></div><div class="end">Built by a student for a take-home project. Built with AI, checked by hand. Contact: kshubham35413@gmail.com. <a href="#overview">Back to top</a></div></footer>
+<script>
+const RAW={"company":"Tarangini Packaging Private Limited","filings":[
+{"id":"S1001","form":"Incorporation","filed":"2016-07-11","financial_year":null,"directors":["Meera Joshi","Arvind Rao"],"capital_inr":100000},
+{"id":"S1014","form":"Accounts","filed":"2017-10-28","financial_year":"2016-17","unit":"rupees","revenue":1840000,"profit":-310000},
+{"id":"S1015","form":"Annual return","filed":"2017-11-26","financial_year":"2016-17","shareholders":2},
+{"id":"S1042","form":"Accounts","filed":"2018-10-30","financial_year":"2017-18","unit":"lakhs","revenue":96.4,"profit":4.1},
+{"id":"S1043","form":"Annual return","filed":"2018-11-29","financial_year":"2017-18","shareholders":2},
+{"id":"S1077","form":"Share allotment","filed":"2019-02-15","financial_year":null,"shares":15000,"raised_inr":4500000},
+{"id":"S1081","form":"Accounts","filed":"29/10/2019","financial_year":"2018-19","unit":"lakhs","revenue":214.7,"profit":18.2},
+{"id":"S1081","form":"Accounts","filed":"2019-10-29","financial_year":"2018-19","unit":"lakhs","revenue":214.7,"profit":18.2},
+{"id":"S1102","form":"Loan registered","filed":"2020-01-20","financial_year":null,"lender":"Sample Bank","amount_inr":12000000},
+{"id":"S1129","form":"Accounts","filed":"2021-01-12","financial_year":"2019-20","unit":"lakhs","revenue":198.3,"profit":-22.6},
+{"id":"S1130","form":"Director left","filed":"2020-12-02","financial_year":null,"name":"Arvind Rao"},
+{"id":"S1131","form":"Director joined","filed":"2020-12-02","financial_year":null,"name":"Farah Khan"},
+{"id":"S1166","form":"Accounts","filed":"2022-10-27","financial_year":"2021-22","unit":"lakhs","revenue":402.9,"profit":31.5},
+{"id":"S1171","form":"Accounts","filed":"2022-12-15","financial_year":"2021-22","unit":"lakhs","revenue":412.9,"profit":29.8,"note":"Revised"},
+{"id":"S1190","form":"Loan repaid","filed":"2019-06-30","financial_year":null,"lender":"Sample Bank","amount_inr":12000000},
+{"id":"S1204","form":"Accounts","filed":"2023-10-29","financial_year":"2022-23","unit":"crores","revenue":6.38,"profit":0.54},
+{"id":"S1205","form":"Annual return","filed":"2023-11-28","financial_year":"2022-23","shareholders":5},
+{"id":"S1239","form":"Accounts","filed":"2024-10-30","financial_year":"2023-24","unit":"lakhs","revenue":8.91,"profit":0.77},
+{"id":"S1266","form":"Accounts","filed":"2025-10-30","financial_year":"2024-25","unit":"lakhs","revenue":1124.6,"profit":102.3}]};
+const $=s=>document.getElementById(s);
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const iso=s=>{const m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(s);return m?`${m[3]}-${m[2]}-${m[1]}`:s};
+const dfmt=s=>{const [y,m,d]=s.split("-");return `${+d} ${MON[m-1]} ${y}`};
+const MUL={rupees:1/1e5,lakhs:1,crores:100};
+const money=l=>{const a=Math.abs(l),s=l<0?"−":"";return a>=100?`${s}₹${(a/100).toFixed(2)} Cr`:`${s}₹${a.toFixed(1)} L`};
+const inr=r=>money(r/1e5);
+
+function build(raw){
+  if(!raw||!Array.isArray(raw.filings)||!raw.filings.length)return null;
+  const issues=[],seen=new Set();
+  let f=raw.filings.filter(x=>{const k=x.id+x.form;if(seen.has(k)){issues.push({t:"Duplicate filing "+x.id,d:`Filing ${x.id} appears twice, once with the date written as ${x.filed}.`,h:"Counted it once and made every date use one format."});return false}seen.add(k);return true});
+  f.forEach(x=>{const n=iso(x.filed);if(n!==x.filed){x.filed=n}});
+  f.sort((a,b)=>a.filed.localeCompare(b.filed));
+  // accounts by FY; later filing (revised) wins
+  const byFY={},revised=[];
+  f.filter(x=>x.form==="Accounts").forEach(x=>{if(byFY[x.financial_year])revised.push([byFY[x.financial_year],x]);byFY[x.financial_year]=x});
+  const units=new Set(f.filter(x=>x.unit).map(x=>x.unit));
+  if(units.size>1)issues.push({t:"Mixed units",d:`Accounts were filed in ${[...units].join(", ")}. Comparing them raw would make 2016-17 look bigger than 2024-25.`,h:"Converted everything to lakhs before charting (1 crore = 100 lakhs)."});
+  const fys=Object.keys(byFY).sort();
+  let rows=fys.map(fy=>{const x=byFY[fy];return{fy,rev:x.revenue*MUL[x.unit],pro:x.profit*MUL[x.unit],unit:x.unit,filed:x.filed,fixed:false}});
+  // gap years
+  const y0=+fys[0].slice(0,4),y1=+fys[fys.length-1].slice(0,4),all=[];
+  for(let y=y0;y<=y1;y++){const fy=`${y}-${String(y+1).slice(2)}`;all.push(rows.find(r=>r.fy===fy)||{fy,gap:true})}
+  // unit-slip detector: value < 10% of both neighbours
+  all.forEach((r,i)=>{const a=all[i-1],b=all[i+1];if(r.gap||!a||!b||a.gap||b.gap)return;
+    if(r.rev<0.1*Math.min(a.rev,b.rev)){const o=r.rev;r.rev*=100;r.pro*=100;r.fixed=true;
+      issues.push({t:`FY ${r.fy} looks 100× too small`,d:`It says ₹${o} lakh, between ${money(a.rev)} and ${money(b.rev)}. Labelled lakhs, but it reads like crores.`,h:`Treated it as ${money(r.rev)} and marked it “corrected” on the chart. Please confirm against the original filing.`})}});
+  all.filter(r=>r.gap).forEach(r=>issues.push({t:`No accounts for FY ${r.fy}`,d:"Nothing was filed for this year.",h:"Left a visible gap on the chart instead of guessing a number."}));
+  revised.forEach(([o,n])=>issues.push({t:`FY ${n.financial_year} was revised`,d:`Original filing showed ${money(o.revenue*MUL[o.unit])} revenue. A revised filing on ${dfmt(n.filed)} shows ${money(n.revenue*MUL[n.unit])}.`,h:"Used the revised numbers and kept the original here for reference."}));
+  const loan=f.find(x=>x.form==="Loan registered"),rep=f.find(x=>x.form==="Loan repaid");
+  if(loan&&rep&&rep.filed<loan.filed)issues.push({t:"Loan repaid before it was taken",d:`Repayment is dated ${dfmt(rep.filed)}, but the loan was registered on ${dfmt(loan.filed)}.`,h:"Showed it on the timeline with a “date needs checking” tag. I did not guess the right date."});
+  const ar=f.filter(x=>x.form==="Annual return");
+  if(ar.length<fys.length)issues.push({t:"Annual returns are incomplete",d:`Only ${ar.length} annual returns for ${fys.length} years of accounts.`,h:"Shareholder count is shown only for the years where it was filed."});
+  if(f.some((x,i)=>i&&x.id<f[i-1].id&&x.filed>f[i-1].filed))issues.push({t:"Filings were out of order",d:"The list was not in date order. A director change from 2020 sat after an account filed in 2021.",h:"Sorted everything by filing date."});
+  return{name:raw.company,f,all,issues,ar}
+}
+
+function chart(all,key,title,signed){
+  const W=640,H=signed?230:250,L=10,R=10,T=26,B=36,n=all.length,bw=(W-L-R)/n;
+  const vals=all.filter(r=>!r.gap).map(r=>r[key]);
+  const mx=Math.max(...vals,0),mn=signed?Math.min(...vals,0):0,rng=(mx-mn)||1;
+  const y=v=>T+(H-T-B)*(1-(v-mn)/rng),z=y(0);
+  let s=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}">`;
+  all.forEach((r,i)=>{const x=L+i*bw+bw*.16,w=bw*.68,cx=L+i*bw+bw/2;
+    s+=`<text x="${cx}" y="${H-12}" text-anchor="middle">${r.fy.slice(2)}</text>`;
+    if(r.gap){s+=`<rect x="${x}" y="${T+10}" width="${w}" height="${H-T-B-10}" rx="4" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="5 4"/><text x="${cx}" y="${(H+T)/2}" text-anchor="middle" font-size="15">no filing</text>`;return}
+    const v=r[key],yy=y(v),top=Math.min(yy,z),h=Math.max(Math.abs(yy-z),2);
+    const col=key==="rev"?"var(--rev)":(v<0?"var(--loss)":"var(--gain)");
+    s+=`<rect x="${x}" y="${top}" width="${w}" height="${h}" rx="3" fill="${col}"${r.fixed?' opacity=".6" stroke="var(--warn)" stroke-width="2" stroke-dasharray="4 3"':''}/>`;
+    s+=`<text class="v" x="${cx}" y="${v<0?top+h+16:top-6}" text-anchor="middle" font-size="15">${money(v).replace("₹","").replace(" Cr","Cr").replace(" L","L")}</text>`});
+  if(signed)s+=`<line x1="${L}" x2="${W-R}" y1="${z}" y2="${z}" stroke="var(--line)" stroke-width="2"/>`;
+  return s+"</svg>"
+}
+
+function render(d){
+  const A=d.all.filter(r=>!r.gap),last=A[A.length-1],first=A[0];
+  const prev=A[A.length-2],cag=(Math.pow(last.rev/first.rev,1/(A.length-1))-1)*100;
+  const loss=A.filter(r=>r.pro<0).map(r=>r.fy);
+  const inc=d.f.find(x=>x.form==="Incorporation"),allot=d.f.find(x=>x.form==="Share allotment"),loan=d.f.find(x=>x.form==="Loan registered");
+  const sh=d.ar.map(x=>x.shareholders);
+  const story=`Founded in ${inc?inc.filed.slice(0,4):"?"}, ${esc(d.name)} grew revenue from ${money(first.rev)} to ${money(last.rev)} in ${A.length} years of accounts. It lost money in ${loss.length?loss.map(l=>"FY "+l).join(" and "):"no year"}, raised ${allot?inr(allot.raised_inr):"no outside money"} from new shareholders${allot?" in "+allot.filed.slice(0,4):""}, and made ${money(last.pro)} profit in the latest year.`;
+  const ev=[];
+  d.f.forEach(x=>{
+    if(x.form==="Incorporation")ev.push({d:x.filed,c:"ev",t:"Company founded",s:`${x.directors.join(" and ")} start it with ${inr(x.capital_inr)} capital.`});
+    if(x.form==="Share allotment")ev.push({d:x.filed,c:"ev",t:`Raised ${inr(x.raised_inr)}`,s:`${x.shares.toLocaleString("en-IN")} new shares issued.`});
+    if(x.form==="Loan registered")ev.push({d:x.filed,c:"ev",t:`Took a ${inr(x.amount_inr)} loan`,s:`Lender: ${esc(x.lender)}.`});
+    if(x.form==="Loan repaid")ev.push({d:x.filed,c:"bad",t:`Loan marked repaid`,s:`${inr(x.amount_inr)} to ${esc(x.lender)}.`,tag:"date needs checking"});
+    if(x.form==="Director left")ev.push({d:x.filed,c:"ev",t:`${esc(x.name)} left as director`});
+    if(x.form==="Director joined")ev.push({d:x.filed,c:"ev",t:`${esc(x.name)} joined as director`});
+    if(x.form==="Annual return")ev.push({d:x.filed,c:"ev",t:`Shareholders: ${x.shareholders}`,s:`Annual return for FY ${x.financial_year}.`});
+    if(x.form==="Accounts"){const r=A.find(a=>a.fy===x.financial_year);
+      ev.push({d:x.filed,c:r.pro<0?"bad":"",t:`FY ${r.fy}: revenue ${money(r.rev)}, ${r.pro<0?"loss":"profit"} ${money(Math.abs(r.pro))}`,s:x.note?"Revised accounts replace the earlier filing.":"",tag:r.fixed?"corrected unit":""})}
+  });
+  ev.sort((a,b)=>a.d.localeCompare(b.d));
+  $("app").innerHTML=`
+  <div class="hero" id="overview"><div><span class="badge">Sample company, made-up figures</span><h1>The story of ${esc(d.name)}, in one minute.</h1><p class="sub">Read from ${d.f.length} filings: how it grew, where it lost money, and what the data got wrong.</p><div class="cta"><a href="#financials">See revenue and profit</a><a href="#data">See the data problems</a><label class="up">Upload your own filings (JSON)<input type="file" id="f" accept=".json,application/json" hidden></label><button class="rs" id="rs" type="button">Use sample data</button></div></div><div class="snap"><div class="hd"><b>Company snapshot</b><span>Sample</span></div><div class="top"><div class="ring">${d.issues.length}</div><div><b>Problems found</b><small>Each one is explained below</small></div></div>${A.slice(-5).map(r=>`<div class="br"><span>${r.fy.slice(2)}</span><i><u style="width:${Math.max(3,r.rev/last.rev*100)}%"></u></i><b>${money(r.rev)}</b></div>`).join("")}<div class="flag"><small>Biggest red flag found</small>${esc((d.issues.find(i=>/Loan/.test(i.t))||d.issues[0]||{t:"Nothing flagged"}).t)}</div></div></div>
+  <p class="story">${story}</p>
+  <div class="stats">
+   <div class="stat"><b>${money(last.rev)}</b><span>Revenue, FY ${last.fy}</span></div>
+   <div class="stat"><b class="${last.pro<0?"neg":"pos"}">${money(last.pro)}</b><span>Profit, FY ${last.fy}</span></div>
+   <div class="stat"><b>${cag.toFixed(0)}% a year</b><span>Average revenue growth</span></div>
+   <div class="stat"><b>${sh[0]??"–"} → ${sh[sh.length-1]??"–"}</b><span>Shareholders</span></div>
+  </div>
+  <section><h2>What the story checks</h2><p class="sub">Seven things, each shown on its own so you can see what changed and why.</p><div class="grid"><div><b>Revenue</b><p>Sales for every year filed, on one scale.</p></div><div><b>Profit</b><p>Which years made money and which lost it.</p></div><div><b>Timeline</b><p>Every filing in date order, in plain words.</p></div><div><b>Funding and loans</b><p>When money came in and what was borrowed.</p></div><div><b>Directors</b><p>Who joined or left, and when.</p></div><div><b>Units</b><p>Rupees, lakhs and crores brought to one unit.</p></div><div><b>Gaps and revisions</b><p>Missing years, duplicates and revised accounts.</p></div><div class="go"><b>See the problems we found</b><a href="#data">Open data checks</a></div></div></section>
+  <section id="financials"><h2>Revenue</h2><p class="sub">In ₹ lakh (L) or crore (Cr). Dashed boxes mean nothing was filed.</p>${chart(d.all,"rev","Revenue by financial year")}
+   <div class="legend"><span><i style="background:var(--rev)"></i>Revenue</span><span><i style="background:var(--rev);opacity:.6;outline:2px dashed var(--warn)"></i>Corrected unit</span></div></section>
+  <section><h2>Profit</h2><p class="sub">Green is profit, red is loss.</p>${chart(d.all,"pro","Profit by financial year",true)}</section>
+  <section id="timeline"><h2>Year by year</h2><ol class="tl">${ev.map(e=>`<li class="${e.c||""}"><time datetime="${e.d}">${dfmt(e.d)}</time><strong>${e.t}${e.tag?`<span class="tag">${e.tag}</span>`:""}</strong>${e.s||""}</li>`).join("")}</ol></section>
+  <section id="data"><h2>Problems in the data, and what I did</h2><p class="sub">${d.issues.length} things looked wrong. Tap one to see the fix.</p>
+   ${d.issues.map(i=>`<details class="issue"><summary>${esc(i.t)}</summary><p>${esc(i.d)}</p><p><b>What I did:</b> ${esc(i.h)}</p></details>`).join("")}</section>
+  <section><h2>The numbers</h2><div class="tw"><table><thead><tr><th>FY</th><th>Revenue</th><th>Profit</th></tr></thead><tbody>${d.all.map(r=>r.gap?`<tr><td>${r.fy}</td><td colspan="2" style="color:var(--mute)">No filing</td></tr>`:`<tr><td>${r.fy}</td><td>${money(r.rev)}</td><td class="${r.pro<0?"neg":"pos"}">${money(r.pro)}</td></tr>`).join("")}</tbody></table></div></section>`;
+}
+function fail(t,s){$("app").innerHTML=`<div class="msg"><strong>${t}</strong>${s}</div>`}
+try{const d=build(RAW);d?render(d):fail("No filings to show","This company has no filings yet. Check the company name and try again.")}
+catch(e){fail("We couldn’t read these filings","The data looks damaged. Please reload, or contact support with the company name.");console.error(e)}
+</script>
+<script>
+function show(raw){try{const d=build(raw);d?render(d):fail("No filings to show","This file has an empty filings list. Add at least one filing and upload it again.")}catch(e){fail("We couldn’t build a story from this file","It needs an Incorporation filing and at least one Accounts filing with revenue, profit and a unit.");console.error(e)}}
+document.addEventListener("click",e=>{if(e.target.id==="rs"){show(JSON.parse(JSON.stringify(RAW)));scrollTo(0,0)}});
+document.addEventListener("change",e=>{if(e.target.id!=="f")return;const file=e.target.files[0];if(!file)return;
+ if(file.size>5e6)return fail("File is too large","Please upload a JSON file under 5 MB.");
+ const r=new FileReader();r.onerror=()=>fail("We couldn’t read the file","Save it again and upload it once more.");
+ r.onload=()=>{let j;try{j=JSON.parse(r.result)}catch{return fail("This isn’t valid JSON","Open the file in a text editor and look for a missing comma or bracket.")}
+  if(!j||!Array.isArray(j.filings))return fail("No filings found in this file","The file needs a “filings” list, like the sample.");
+  if(j.filings.some(x=>x&&x.form==="Accounts"&&!(x.unit in MUL)))return fail("An Accounts filing has no valid unit","Each Accounts filing needs a unit: rupees, lakhs or crores.");
+  show(j);scrollTo(0,0)};r.readAsText(file);e.target.value=""});
+</script>
+</body>
+</html>
