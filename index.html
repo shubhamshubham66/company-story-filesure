@@ -102,6 +102,37 @@ footer{background:var(--card);color:var(--mute);margin-top:0;border-top:1px soli
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--rev);outline-offset:2px;border-radius:4px}
 @media(min-width:720px){main{padding:40px 24px 72px}.stats{grid-template-columns:repeat(4,1fr)}section{padding:24px}}
 @media print{body{background:#fff}}
+
+/* Responsive desktop and mobile refinements */
+main,nav.top .in,footer .in,footer .end,.band .in{max-width:1120px}
+.hero>* , .stats>* , .grid>*{min-width:0}
+.tw{max-width:100%;overscroll-behavior-x:contain}
+@media(min-width:900px){
+ main{padding:40px 32px 72px}
+ .hero{grid-template-columns:1.15fr 1fr;gap:40px;padding:48px}
+ .stats{gap:16px}
+ .stat{padding:20px}
+ section{padding:28px;margin-top:24px}
+}
+@media(max-width:600px){
+ main{padding:16px 12px 40px}
+ nav.top .in{padding:0 10px;gap:2px}
+ nav.top a{font-size:.82rem;padding:12px 8px;flex-shrink:0}
+ .hero{padding:22px 14px;gap:20px}
+ .hero h1{font-size:clamp(1.65rem,7vw,2.2rem);overflow-wrap:anywhere}
+ .hero .cta>*{flex:1 1 140px;text-align:center}
+ .snap{padding:12px}
+ .br{grid-template-columns:42px minmax(0,1fr) 70px;gap:6px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .stat{padding:12px 10px}
+ .stat b{font-size:1.2rem;overflow-wrap:anywhere}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid div{padding:12px}
+ section{padding:16px 12px}
+ .band .cta a{flex:1 1 140px;text-align:center}
+}
+@media(max-width:350px){.grid{grid-template-columns:1fr}.snap .top{gap:8px}}
+
 </style>
 </head>
 <body>
